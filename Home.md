@@ -1,1 +1,1 @@
-Welcome to the Pytorch-Image-Classification wiki!
+Pytorch  CIFAR10 图像分类篇 汇总
